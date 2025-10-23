@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Discount calculator </h1>
+    <input type="number" id="price" placeholder="Enter price">
+    <input type="number" id="discount" placeholder="Enter Discount (%)">
+    <button onclick="CalcDiscount()">Calculate</button>
+    <div id="result"></div>
+    <script>
+        function CalcDiscount(){
+            const price = Number(document.getElementById("price").value);
+            const discount = Number (document.getElementById("discount").value);
+
+            const finalprice = price - (price * discount / 100);
+
+             document.getElementById("result").innerText =
+             `Final price After discount ${finalprice}`;
+        }
+    </script>
+</body>
+</html>
